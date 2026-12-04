@@ -14,8 +14,16 @@
 
 ## 开源作品
 
+> **Featured · [Codebase Atlas](https://github.com/imsoso/codebase-atlas)**
+> 把 TypeScript、JavaScript、React Native、Swift、Objective-C、Kotlin 与 Java 仓库变成可缩放的交互式架构地图。
+> 免构建静态分析（TS Compiler API + Tree-sitter WASM）· 模块 → 文件 → 符号三级语义缩放 · 全仓 `⌘K` 搜索与上下游关系导航 · React Native 原生桥接追踪 · Git 变更热区 · 15 秒自动导览。
+> ```sh
+> npx codebase-atlas-cli /path/to/repo
+> ```
+
 | 项目 | 说明 |
 |---|---|
+| [codebase-atlas](https://github.com/imsoso/codebase-atlas) | 代码库交互式架构地图：支持 TS/JS/RN/iOS/Android 三级语义缩放、全仓符号关系导航、原生桥接追踪与 Git 变更热区 |
 | [ai-refresh](https://github.com/imsoso/ai-refresh) | 定时最小请求预热 AI 编程订阅 5h 用量窗口（zcode/Gemini/Claude/Codex），pmset 唤醒合盖 Mac，逐 AI 开关 |
 | [manga-tools](https://github.com/imsoso/manga-tools) | Kindle 漫画 mobi 一键转 iPad 友好固定版式 EPUB，无需 Calibre，纯 Python 标准库 |
 | [chhMonitor](https://github.com/imsoso/chhMonitor) | Chiphell 二手区上新提醒 · 非官方 Chrome 扩展，关键词与卖家过滤 |
