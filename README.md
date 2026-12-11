@@ -14,6 +14,12 @@
 
 ## 开源作品
 
+> **Featured · [DApp Guard](https://github.com/imsoso/dapp-guard)**
+> Web3 DApp 与 SaaS 网站巡检 CLI：检查响应式布局、死链、运行时错误和只读 RPC / 钱包弹窗，并生成本地报告。
+> ```sh
+> git clone https://github.com/imsoso/dapp-guard.git
+> ```
+
 > **Featured · [AgentMast](https://github.com/imsoso/agentmast)**
 > 并行 AI 编码 Agent（Claude Code / Codex / ZCode / Antigravity）的本地优先统一看板与 Telegram 远程审批遥控器。
 > 原生自动审批优先 · Codex 串联代理（持久前缀与会话授权） · Antigravity ACP 代理 · 实时 Token 与费用统计。
@@ -30,6 +36,7 @@
 
 | 项目 | 说明 |
 |---|---|
+| [dapp-guard](https://github.com/imsoso/dapp-guard) | Web3 DApp 与 SaaS 上线巡检：响应式布局、死链、运行时错误和只读 RPC 检查 |
 | [agentmast](https://github.com/imsoso/agentmast) | 并行 AI 编码 Agent 统一看板与 Telegram 远程审批：支持 Claude Code、Codex、ZCode、Antigravity 状态监控、授权与 Token 用量 |
 | [codebase-atlas](https://github.com/imsoso/codebase-atlas) | 代码库交互式架构地图：支持 TS/JS/RN/iOS/Android 三级语义缩放、全仓符号关系导航、原生桥接追踪与 Git 变更热区 |
 | [ai-refresh](https://github.com/imsoso/ai-refresh) | 定时最小请求预热 AI 编程订阅 5h 用量窗口（zcode/Gemini/Claude/Codex），pmset 唤醒合盖 Mac，逐 AI 开关 |
