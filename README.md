@@ -14,6 +14,12 @@
 
 ## 开源作品
 
+> **Featured · [rogue-bg-cleaner](https://github.com/imsoso/rogue-bg-cleaner)**
+> Windows 流氓软件后台一键清理 + 防复活监测：按组原子清除进程 / Run 键 / 计划任务 / 服务，四类自启面全量枚举（含任务管理器看不到的 hive）+ 基线 diff + 档位漂移检测；删除前导出回滚证据，代码层红线防误伤。
+> ```sh
+> git clone https://github.com/imsoso/rogue-bg-cleaner.git
+> ```
+
 > **Featured · [DApp Guard](https://github.com/imsoso/dapp-guard)**
 > Web3 DApp 与 SaaS 网站巡检 CLI：检查响应式布局、死链、运行时错误和只读 RPC / 钱包弹窗，并生成本地报告。
 > ```sh
@@ -36,6 +42,7 @@
 
 | 项目 | 说明 |
 |---|---|
+| [rogue-bg-cleaner](https://github.com/imsoso/rogue-bg-cleaner) | Windows 流氓后台清理与防复活：进程 / Run 键 / 计划任务 / 服务四类按组处置，基线 diff + 档位漂移检测，删除前导出回滚证据，红线保护 |
 | [dapp-guard](https://github.com/imsoso/dapp-guard) | Web3 DApp 与 SaaS 上线巡检：响应式布局、死链、运行时错误和只读 RPC 检查 |
 | [agentmast](https://github.com/imsoso/agentmast) | 并行 AI 编码 Agent 统一看板与 Telegram 远程审批：支持 Claude Code、Codex、ZCode、Antigravity 状态监控、授权与 Token 用量 |
 | [codebase-atlas](https://github.com/imsoso/codebase-atlas) | 代码库交互式架构地图：支持 TS/JS/RN/iOS/Android 三级语义缩放、全仓符号关系导航、原生桥接追踪与 Git 变更热区 |
